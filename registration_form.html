@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form</title>
+        <style>
+            .form-row{
+                display:flex;
+                align-items:center;
+                margin-bottom:15px;
+            }
+            label{
+                width:150px;
+            }
+            input{
+                padding:6px;
+            }
+            form{
+                width:450px;
+                margin:auto;
+                padding:20px;
+                border:2px solid blue;
+                border-radius:"10px;"
+            }
+        </style>
+    </head>
+    <body style="background-color:skyblue">
+        <h1 style="text-align: center;">STUDENT REGISTRATION FORM</h1>
+        <form onsubmit="event.preventDefault();alert('Registration Successful!')" style="background-color:white">
+            <div class="form-row">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" minlength="3" required>
+            </div>
+            <br><br>
+            <div class="form-row">
+                <label>ID</label>
+                <input type="text" placeholder="Enter your id">
+            </div>
+            <br><br>
+            <div class="form-row">
+                <label>Mobile Number</label>
+                <input type="tel" placeholder="Enter mobile number" maxlength="10" required>
+                </div>
+            <br><br>
+            <div class="form-row">
+                <label> Date of Birth:</label>
+                <input type="date" name="dob" requiired>
+            </div>
+            <br><br>
+            <div class="form-row">
+                <label>Email</label>
+                <input tpe="Email" placeholder="Enter your clg email" required>
+            </div>
+            <br><br>
+            <div class="form-row">
+                <label>Department</label> <br>
+                <input type="radio" name="dept" value="CSE">CSE
+                <br>
+                <input type="radio" name="dept" value="ECE">ECE
+                <br>
+                <input type="radio" name="dept" value="EEE">EEE
+                </div>
+                <br>
+            <div class="form-row">
+            <label>Languages</label>
+            <select name="language">
+                <option>Select Languages</option>
+                <option>C</option>
+                <option>Python</option>
+                <option>Java</option>
+                <option>C++</option>
+            </select>
+            </div>
+            <br><br>
+            <div class="form-row">
+                <label>Hobbies</label>
+                <div>
+                    <input type="checkbox" name="hobby" value="singing">singing
+                    <br>
+                    <input type="checkbox" name="hobby" value="reading">reading
+                    <br>
+                    <input type="checkbox" name="hobby" value="playing">playing
+                    <br>
+                    <input type="checkbox" name="hobby" value="writing">writing
+                    <br>
+                </div>
+            </div>
+            <div class="form-row">
+                <label>Address:</label>
+                <textarea name="address"
+                rows="4"
+                cols="25"
+                placeholder="Enter our address" required></textarea>
+            </div>
+            <button type="submit" style="background-color:blue;color:white"> Submit</button>
+            <button type="reset">RESET</button>
+        </form>
+    </body>
+</html>
